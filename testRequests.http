@@ -1,0 +1,4 @@
+### GET request to example server
+curl -s -X POST http://localhost:8080/notify/email -H 'Content-Type: application/json' -d '{"message":"Hello from qualifiers"}'
+
+###
